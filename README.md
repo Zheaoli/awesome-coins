@@ -126,6 +126,7 @@ Actual Hosted Coin Wallets:
 - [Bittrex](https://bittrex.com) — Wallets for all currencies, trading to/from all currencies.
 - [Qvolta](https://qvolta.com) — Sell and buy crypto assets around the world for local payment methods.
 - [InstaEx](https://instaex.io) - Instant Cryptocurrency Exchange.
+- [BitcoinVN](https://bitcoinvn.io) — Non-custodial instant swap exchange supporting 103+ assets including BTC (Lightning), ETH, USDT, XMR, and ZEC. Operating since 2014.
 - [ExchangeRates.Pro](https://exchangerates.pro) — Price comparison of exchanges worldwide, including the P2P market.
 
 
