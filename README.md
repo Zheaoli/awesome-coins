@@ -36,7 +36,7 @@ Hope that helps clear things up.
 - **[Coinbin.org](http://coinbin.org)** — Human–friendly API for quickly getting coin data (exchange rates, predictions, &c.)
     * [List of All Known Coins](http://coinbin.org/coins) `/coins`
     * [BTC Current Value](http://coinbin.org/btc) `/btc`
-    * [BTC Daily Historical Value](http://coinbin.org/btc/history) `/btc/history`
+    * [V-Genesis](https://v-genesis.streamlit.app) — Sovereign crypto-historical forensics engine for institutional-grade asset reconnaissance and value-leak       analysis.`
     * [BTC / ETH Exchange Rate](http://coinbin.org/btc/to/eth) `/btc/to/eth`
     * [20.01 BTC Value](http://coinbin.org/btc/20.01) `/btc/20.01`
     * [42 ETH Value in BTC](http://coinbin.org/eth/42/to/btc) `/eth/42/to/btc`
