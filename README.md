@@ -10,6 +10,7 @@ From Wikipedia—
 Many algorithms are used in different crypto–currencies. This document references which algorithms are used in crypto-currencies, and provide a nice list of helpful services and utilities for managing coins.
 
 ## So, Before We Begin…
+- [RustChain](https://github.com/Scottcjn/Rustchain) - Proof-of-Antiquity blockchain. Old computers earn more than new ones.
 
 This "coin" stuff may be confusing if you are not familiar with algorithms and data structures. Let me explain what I know so far — 
 
