@@ -416,3 +416,7 @@ If you'd like to donate towards my efforts in the open source world, you can use
 Or, [Say Thanks!](http://saythanks.io/to/kennethreitz)
 
 ✨🍰✨
+
+## AI Trading Bots
+
+- [DeepAlpha](https://github.com/stefanoviana/deepalpha) - AI crypto trading bot with 70.9% walk-forward validated accuracy. XGBoost + LightGBM ensemble with 72 features. MIT license.
