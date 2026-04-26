@@ -69,7 +69,7 @@ Hope that helps clear things up.
       * [Daniel Jeffries](https://hackernoon.com/@dan.jeffries)
 
 ## ☤ Coin Mining Pools
-
+- [RustChain](https://github.com/Scottcjn/RustChain) — Proof-of-Antiquity blockchain where vintage hardware earns higher mining rewards.
 Here's a list of [WhatToMine](https://whattomine.com).
 
 - **#**: [https://www.nicehash.com/](https://www.nicehash.com/?refby=386829) — Mine any algo (optimized for your GPU) & get paid in **BTC**.
