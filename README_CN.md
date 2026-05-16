@@ -34,6 +34,7 @@
     * [42 ETH 价格（BTC）](http://coinbin.org/eth/42/to/btc) `/eth/42/to/btc`
     * 支持所有加密货币.
 - [CoinMarketCap](https://coinmarketcap.com) — 所有加密货币实时Dashboard.
+- [Sharpe](https://www.sharpe.ai/) — 面向加密货币市场的交易情报工具，覆盖衍生品、DEX 流向、链上风险、叙事和情绪。
 - [MoneyHash](https://moneyhash.today) — 根据可用的算力在货币市场计算出利润率。
 
 ## ☤ 阅读资源
