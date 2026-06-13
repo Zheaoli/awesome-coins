@@ -38,6 +38,7 @@ Hope that helps clear things up.
     * [BTC Current Value](http://coinbin.org/btc) `/btc`
     * [BTC Daily Historical Value](http://coinbin.org/btc/history) `/btc/history`
     * [BTC / ETH Exchange Rate](http://coinbin.org/btc/to/eth) `/btc/to/eth`
+* [SwapTitan](https://swaptitan.net) - Instant no-KYC swap for 1288+ coins. BTC, ETH, SOL, XMR and more. No account. CLI: `npx terafab-cli`. API + MCP server. ~0.9% fee.
     * [20.01 BTC Value](http://coinbin.org/btc/20.01) `/btc/20.01`
     * [42 ETH Value in BTC](http://coinbin.org/eth/42/to/btc) `/eth/42/to/btc`
     * Supports all crypto–currencies.
